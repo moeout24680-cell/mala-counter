@@ -1,0 +1,839 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://embed.fbsbx.com/playables/view/1695176734862274/?ext=1789169627&hash=Q92gDAFpxSJLU1QyPso52Pb1W7nu
+Subject: =?utf-8?Q?=E1=80=95=E1=80=AF=E1=80=90=E1=80=AE=E1=80=B8=20=E1=80=85=E1=80?=
+ =?utf-8?Q?=AD=E1=80=95=E1=80=BA=E1=80=80=E1=80=AD=E1=80=9B=E1=80=AD=E1=80?=
+ =?utf-8?Q?=9A=E1=80=AC?=
+Date: Sun, 14 Jun 2026 06:41:58 +0700
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--zg058FZn96DYWvIOWw27K10F9rdVgRO3pcAzLbvR4s----"
+
+
+------MultipartBoundary--zg058FZn96DYWvIOWw27K10F9rdVgRO3pcAzLbvR4s----
+Content-Type: text/html
+Content-ID: <frame-F154B3C17C5FAF2C00DC8D6298B6DD72@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: https://embed.fbsbx.com/playables/view/1695176734862274/?ext=1789169627&hash=Q92gDAFpxSJLU1QyPso52Pb1W7nu
+
+<!DOCTYPE html><html lang="my" class="dark"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-07b608a2-c84f-485e-8528-79d29f2f02e6@mhtml.blink" /><link rel="stylesheet" type="text/css" href="cid:css-4cab48ec-9958-4470-b79a-edb9853446b3@mhtml.blink" />
+<!-- Playables SDK -->
+
+<!-- PLAYABLE_TOUCH_PATCH_V1 -->
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#1c1917">
+<title>ပုတီး စိပ်ကိရိယာ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+
+
+
+<link rel="manifest" href="blob:https://embed.fbsbx.com/b4c2ff80-7ca2-499f-84e4-a7e0dcf41a90"></head>
+<body class="min-h-screen font-myanmar antialiased">
+<div class="max-w-[980px] mx-auto px-4 sm:px-7 lg:px-8 pt-5 pb-24 sm:pb-12">
+
+  <!-- Top bar -->
+  <header class="flex items-center justify-between mb-5 sm:mb-7">
+    <div class="flex items-center gap-3">
+      <div class="w-10 h-10 rounded-full flex items-center justify-center" style="background: linear-gradient(135deg, #edd09a, #c88b34); box-shadow: 0 3px 10px rgba(140,90,30,0.21);">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6b3a12" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"></path></svg>
+      </div>
+      <div>
+        <div class="text-[11px] tracking-wider text-muted dark:text-dark-muted uppercase">Puti Sip Counter v6</div>
+        <div class="text-[18px] sm:text-[20px] font-semibold text-ink dark:text-dark-ink -mt-0.5">ပုတီး စိပ်ကိရိယာ</div>
+      </div>
+    </div>
+    <div class="flex items-center gap-2">
+      <button id="themeModeBtn" class="icon-btn" aria-label="အလင်းအမှောင် ပြောင်းရန်" title="အလင်းအမှောင်">
+        <svg id="themeModeIcon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="grid grid-cols-1 lg:grid-cols-[1.15fr_0.85fr] gap-6 lg:gap-8 items-start">
+    <!-- Left: Bead counter -->
+    <section>
+      <div class="soft-card rounded-[28px] px-5 sm:px-9 pt-7 pb-8 sm:pb-10">
+        <!-- Current chant mini -->
+        <div class="flex items-center justify-center gap-2 text-[13.5px] text-muted dark:text-dark-muted mb-2">
+          <span id="currentChantNameTop" class="font-semibold text-ink dark:text-dark-ink">အရဟံ</span>
+          <span class="opacity-60">•</span>
+          <span id="currentChantNoteTop" class="truncate max-w-[200px]">နေ့စဉ် ပုတီး</span>
+          <button id="editCurrentBtn" class="ml-1 text-gold hover:underline text-[12.5px]">ပြင်ရန်</button>
+        </div>
+
+        <!-- Count -->
+        <div class="text-center mt-4 mb-3">
+          <div id="bigCount" class="counter-num text-[68px] sm:text-[82px] leading-none text-ink dark:text-dark-ink no-select">၀</div>
+          <div class="text-[15px] text-muted dark:text-dark-muted mt-1">
+            <span id="countFraction">၀ / ၁၀၈</span>
+          </div>
+          <div class="max-w-[290px] mx-auto mt-3">
+            <div class="progress-track"><div id="progressFill" class="progress-fill" style="width:0%"></div></div>
+          </div>
+          <div class="text-[12.5px] text-muted dark:text-dark-muted mt-3 hint-tap" id="tapHint">ပုတီးစေ့ကို နှိပ်ပါ</div>
+        </div>
+
+        <!-- Mala bead area -->
+        <div class="mt-5 mb-3 flex-col items-center">
+          <div class="mala-strand"></div>
+          <div class="bead-wrap mt-1" id="beadWrap">
+            <div class="bead-ring"></div>
+            <div id="bead" class="bead no-select skin-gold" role="button" aria-label="ပုတီးစေ့ နှိပ်ရန်">
+              <div class="bead-top-cap"><div class="bead-top-knob"></div></div>
+              <div class="bead-highlight"></div>
+              <div class="bead-grain" id="beadGrain"></div>
+              <div class="bead-center-om">ॐ</div>
+            </div>
+          <div class="text-[11.5px] text-muted dark:text-dark-muted mt-3">ဖိထားပါက -၁ လျော့မည်</div>
+        </div>
+
+        <!-- Target presets -->
+        <div class="mt-5">
+          <div class="text-[12.5px] text-muted dark:text-dark-muted mb-2 text-center">ပစ်မှတ်</div>
+          <div class="flex flex-wrap gap-2 justify-center" id="targetPresets">
+    <button class="target-pill " data-target="9">၉</button>
+  
+    <button class="target-pill " data-target="18">၁၈</button>
+  
+    <button class="target-pill " data-target="27">၂၇</button>
+  
+    <button class="target-pill " data-target="42">၄၂</button>
+  
+    <button class="target-pill active" data-target="108">၁၀၈</button>
+  </div>
+        </div>
+
+        <!-- Controls row -->
+        <div class="flex flex-wrap items-center justify-center gap-3 mt-6 text-[13.5px]">
+          <button id="resetBtn" class="px-4 py-2 rounded-full border border-[#e2cfb0] dark:border-[#423731] bg-[#fffcf5] dark:bg-dark-surface hover:bg-[#fdf4e3] dark:hover:bg-[#312b26] text-ink dark:text-dark-ink font-medium flex items-center gap-1.5">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 3-6.7M3 3v6h6"></path></svg>
+            သုည ပြန်စရန်
+          </button>
+          <button id="undoBtn" class="px-4 py-2 rounded-full border border-[#e2cfb0] dark:border-[#423731] bg-[#fffcf5] dark:bg-dark-surface hover:bg-[#fdf4e3] dark:hover:bg-[#312b26]">နောက်ပြန်ဆုတ်ရန်</button>
+          <div class="flex items-center gap-1.5 pl-1">
+            <button id="soundBtn" class="icon-btn !w-[38px] !h-[38px]" title="အသံ">
+              <svg id="soundIcon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" style="opacity: 1;"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg>
+            </button>
+            <button id="vibeBtn" class="icon-btn !w-[38px] !h-[38px]" title="တုန်ခါမှု" style="opacity: 1;">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M2 12s2-4 5-4 5 4 5 4 2-4 5 4 5 4"></path></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Sound choice -->
+        <div class="flex flex-wrap justify-center gap-2 mt-4 text-[12.5px]" id="soundChoices">
+          <button data-sound="bell1" class="sound-choice px-3 py-1.5 rounded-full border border-[#e2cfb0] dark:border-[#423731] !bg-[#f3e4c8] dark:!bg-[#342d27]">ခေါင်းလောင်း ၁</button>
+          <button data-sound="bell2" class="sound-choice px-3 py-1.5 rounded-full border border-[#e2cfb0] dark:border-[#423731]">ခေါင်းလောင်း ၂</button>
+          <button data-sound="bell3" class="sound-choice px-3 py-1.5 rounded-full border border-[#e2cfb0] dark:border-[#423731]">ခေါင်းလောင်း ၃</button>
+          <label class="px-3 py-1.5 rounded-full border border-[#e2cfb0] dark:border-[#423731] cursor-pointer hover:bg-[#fdf4e3] dark:hover:bg-[#312b26]">
+            ကိုယ်ပိုင်တင်ရန်
+            <input type="file" id="customSoundInput" accept="audio/*" class="hidden">
+          </label>
+        </div>
+
+        <!-- Theme / Bead skin selector -->
+        <div class="mt-7 pt-5 border-t border-[#eadcc3] dark:border-[#352d27]">
+          <div class="flex items-center justify-between mb-3">
+            <div class="text-[13px] font-semibold text-ink dark:text-dark-ink">ပုတီးစေ့ ပုံစံ</div>
+            <div class="text-[11.5px] text-muted dark:text-dark-muted">Theme</div>
+          </div>
+          <div class="flex flex-wrap items-center justify-center gap-3" id="skinPicker">
+            <button class="skin-swatch active" data-skin="gold" aria-label="ရွှေ" title="ရွှေ" style="background: radial-gradient(circle at 30% 30%, #f7d98d, #b97a2a);"></button>
+            <button class="skin-swatch" data-skin="wood" aria-label="သစ်သား" title="သစ်သား" style="background: radial-gradient(circle at 30% 30%, #d2a276, #6b371a);"></button>
+            <button class="skin-swatch" data-skin="jade" aria-label="ကျောက်စိမ်း" title="ကျောက်စိမ်း" style="background: radial-gradient(circle at 30% 30%, #bfe9d2, #2b7d5b);"></button>
+            <button class="skin-swatch" data-skin="bodhi" aria-label="ဗောဓိ" title="ဗောဓိ" style="background: radial-gradient(circle at 30% 30%, #8a6650, #26150c);"></button>
+            <button class="skin-swatch" data-skin="lotus" aria-label="ကြာပန်း" title="ကြာပန်း" style="background: radial-gradient(circle at 30% 30%, #ffc8da, #b63b66);"></button>
+          </div>
+        </div>
+
+        <!-- History -->
+        <div class="mt-6 pt-5 border-t border-[#eadcc3] dark:border-[#352d27]">
+          <div class="flex items-center justify-between mb-2">
+            <div class="text-[13px] font-semibold">မှတ်တမ်း</div>
+            <button id="clearHistoryBtn" class="text-[12px] text-muted dark:text-dark-muted hover:underline">ရှင်းလင်းမည်</button>
+          </div>
+          <div id="historyList" class="text-[12.7px] text-muted dark:text-dark-muted max-h-[160px] overflow-auto pr-1 space-y-1.5"><div class="opacity-70">မှတ်တမ်း မရှိသေးပါ</div></div>
+        </div>
+
+      </div>
+
+      <div class="text-center text-[11.5px] text-muted dark:text-dark-muted mt-3 px-4">
+        စေ့ကို နှိပ်ရုံဖြင့် ရေတွက်မည်။ တခြားနေရာ နှိပ်လျှင် မရေတွက်ပါ။
+      </div>
+    </div></section>
+
+    <!-- Right: Chant list -->
+    <aside>
+      <div class="soft-card rounded-[26px] px-5 sm:px-6 pt-5 pb-5">
+        <div class="flex items-center justify-between mb-4">
+          <div class="text-[16px] font-semibold">ရွတ်ဖတ်ပုဒ်များ</div>
+          <button id="addChantBtn" class="text-[13px] px-3 py-1.5 rounded-full bg-[#f3e4c8] dark:bg-[#342d27] text-[#7a5220] dark:text-[#e2c990] font-medium hover:bg-[#ecdbb6]">+ အသစ်ထည့်ရန်</button>
+        </div>
+
+        <div id="chantList" class="space-y-2.5 max-h-[520px] overflow-auto pr-1">
+    <div class="chant-row border border-[#e4d2b6] dark:border-[#3a312b] rounded-[16px] px-3.5 py-3 cursor-pointer active" data-id="c1">
+      <div class="flex items-center justify-between">
+        <div class="font-semibold text-[15px]">အရဟံ</div>
+        <div class="text-[12.5px] text-muted dark:text-dark-muted">၀ / ၁၀၈</div>
+      </div>
+      <div class="text-[12.5px] text-muted dark:text-dark-muted mt-0.5 truncate">နေ့စဉ် ပုတီး</div>
+      <div class="mt-2 h-[4px] bg-[#eadccd] dark:bg-[#352d27] rounded-full overflow-hidden">
+        <div style="width:0%" class="h-full bg-[#c89a3a] rounded-full"></div>
+      </div>
+    </div>
+  </div>
+
+        <div class="mt-4 pt-4 border-t border-[#eadcc3] dark:border-[#352d27] text-[12.5px] text-muted dark:text-dark-muted space-y-1.5">
+          <div class="flex justify-between"><span>စုစုပေါင်း ရေတွက်ပြီးသား</span><strong id="statTotal" class="text-ink dark:text-dark-ink font-semibold">၀</strong></div>
+          <div class="flex justify-between"><span>ယနေ့</span><strong id="statToday" class="text-ink dark:text-dark-ink font-semibold">၀</strong></div>
+          <div class="flex justify-between"><span>အချိန်စုစုပေါင်း</span><strong id="statTime" class="text-ink dark:text-dark-ink font-semibold">၀ မိနစ်</strong></div>
+        </div>
+      </div>
+
+      <div class="soft-card rounded-[22px] px-5 py-4 mt-4 text-[12.3px] text-muted dark:text-dark-muted leading-relaxed">
+        <div class="font-semibold text-ink dark:text-dark-ink mb-1">အသုံးပြုနည်း</div>
+        ပုတီးစေ့ကို တစ်ချက်နှိပ်တိုင်း +၁ တိုးမည်။ ဖိထားလျှင် −၁ လျော့မည်။ အသံ၊ တုန်ခါမှု၊ ပစ်မှတ်တို့ကို စိတ်ကြိုက်ပြင်နိုင်ပါသည်။ အချက်အလက်အားလုံး သင့်ဖုန်းထဲမှာသာ သိမ်းဆည်းပါသည်။
+      </div>
+    </aside>
+  </div>
+
+  <footer class="text-center text-[11.5px] text-muted dark:text-dark-muted mt-10 pb-4">
+    ပုတီး စိပ်ကိရိယာ v6 • Offline-ready • မြန်မာစာ
+  </footer>
+</div>
+
+<!-- Chant Edit Modal -->
+<div id="chantModal" class="fixed inset-0 z-50 hidden">
+  <div class="absolute inset-0 bg-black/45" id="chantModalBackdrop"></div>
+  <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[92%] max-w-[440px] soft-card rounded-[22px] px-5 py-5 shadow-2xl">
+    <div class="text-[16px] font-semibold mb-3" id="chantModalTitle">ရွတ်ဖတ်ပုဒ် ပြင်ဆင်ရန်</div>
+    <div class="space-y-3 text-[14px]">
+      <div>
+        <label class="text-[12.5px] text-muted dark:text-dark-muted">ရွတ်ဖတ်ပုဒ် အမည်</label>
+        <input id="fName" type="text" class="w-full mt-1 px-3 py-2.5 rounded-xl border border-[#dec8a8] dark:border-[#3d3530] bg-white dark:bg-dark-card outline-none focus:border-gold" placeholder="ဥပမာ - အရဟံ">
+      </div>
+      <div>
+        <label class="text-[12.5px] text-muted dark:text-dark-muted">မှတ်ချက်</label>
+        <input id="fNote" type="text" class="w-full mt-1 px-3 py-2.5 rounded-xl border border-[#dec8a8] dark:border-[#3d3530] bg-white dark:bg-dark-card outline-none focus:border-gold" placeholder="နေ့စဉ် / ရည်ရွယ်ချက်">
+      </div>
+      <div class="grid grid-cols-2 gap-3">
+        <div>
+          <label class="text-[12.5px] text-muted dark:text-dark-muted">ရေတွက်</label>
+          <input id="fCount" type="number" min="0" class="w-full mt-1 px-3 py-2.5 rounded-xl border border-[#dec8a8] dark:border-[#3d3530] bg-white dark:bg-dark-card outline-none focus:border-gold">
+        </div>
+        <div>
+          <label class="text-[12.5px] text-muted dark:text-dark-muted">ပစ်မှတ်</label>
+          <input id="fTarget" type="number" min="1" class="w-full mt-1 px-3 py-2.5 rounded-xl border border-[#dec8a8] dark:border-[#3d3530] bg-white dark:bg-dark-card outline-none focus:border-gold">
+        </div>
+      </div>
+    </div>
+    <div class="flex items-center justify-between mt-5">
+      <button id="deleteChantBtn" class="text-[13px] text-red-600 dark:text-red-400 hover:underline">ဖျက်မည်</button>
+      <div class="flex gap-2">
+        <button id="cancelChantBtn" class="px-4 py-2 rounded-full border border-[#dec8a8] dark:border-[#3d3530] text-[13.5px]">မလုပ်တော့</button>
+        <button id="saveChantBtn" class="px-4 py-2 rounded-full bg-gold text-white text-[13.5px] font-semibold">သိမ်းမည်</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Toast -->
+<div id="toast" class="fixed left-1/2 -translate-x-1/2 bottom-6 bg-[#2b2118] text-[#f9f5ec] text-[13px] px-4 py-2.5 rounded-full shadow-xl opacity-0 pointer-events-none transition duration-200 z-[60]">✓</div>
+
+
+
+
+</body></html>
+------MultipartBoundary--zg058FZn96DYWvIOWw27K10F9rdVgRO3pcAzLbvR4s----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap
+
+@charset "utf-8";
+
+@font-face { font-family: "Noto Sans Myanmar"; font-style: normal; font-weight: 400; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosansmyanmar/v27/AlZZ_y1ZtY3ymOryg38hOCSdOnFq0FP9_gnYM_ME0QeqLzzW6GJXTxJ5K2vF.woff2") format("woff2"); unicode-range: U+1000-109F, U+200C-200D, U+25CC, U+A92E, U+A9E0-A9FE, U+AA60-AA7F, U+116D0-116E3; }
+
+@font-face { font-family: "Noto Sans Myanmar"; font-style: normal; font-weight: 400; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosansmyanmar/v27/AlZZ_y1ZtY3ymOryg38hOCSdOnFq0FP9_gnYM_ME0QeqLzzW-GJXTxJ5K2vF.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Noto Sans Myanmar"; font-style: normal; font-weight: 400; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosansmyanmar/v27/AlZZ_y1ZtY3ymOryg38hOCSdOnFq0FP9_gnYM_ME0QeqLzzW9mJXTxJ5Kw.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Noto Sans Myanmar"; font-style: normal; font-weight: 500; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosansmyanmar/v27/AlZZ_y1ZtY3ymOryg38hOCSdOnFq0FP9_gnYM_ME0QeqLzzW6GJXTxJ5K2vF.woff2") format("woff2"); unicode-range: U+1000-109F, U+200C-200D, U+25CC, U+A92E, U+A9E0-A9FE, U+AA60-AA7F, U+116D0-116E3; }
+
+@font-face { font-family: "Noto Sans Myanmar"; font-style: normal; font-weight: 500; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosansmyanmar/v27/AlZZ_y1ZtY3ymOryg38hOCSdOnFq0FP9_gnYM_ME0QeqLzzW-GJXTxJ5K2vF.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Noto Sans Myanmar"; font-style: normal; font-weight: 500; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosansmyanmar/v27/AlZZ_y1ZtY3ymOryg38hOCSdOnFq0FP9_gnYM_ME0QeqLzzW9mJXTxJ5Kw.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Noto Sans Myanmar"; font-style: normal; font-weight: 600; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosansmyanmar/v27/AlZZ_y1ZtY3ymOryg38hOCSdOnFq0FP9_gnYM_ME0QeqLzzW6GJXTxJ5K2vF.woff2") format("woff2"); unicode-range: U+1000-109F, U+200C-200D, U+25CC, U+A92E, U+A9E0-A9FE, U+AA60-AA7F, U+116D0-116E3; }
+
+@font-face { font-family: "Noto Sans Myanmar"; font-style: normal; font-weight: 600; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosansmyanmar/v27/AlZZ_y1ZtY3ymOryg38hOCSdOnFq0FP9_gnYM_ME0QeqLzzW-GJXTxJ5K2vF.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Noto Sans Myanmar"; font-style: normal; font-weight: 600; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosansmyanmar/v27/AlZZ_y1ZtY3ymOryg38hOCSdOnFq0FP9_gnYM_ME0QeqLzzW9mJXTxJ5Kw.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Noto Sans Myanmar"; font-style: normal; font-weight: 700; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosansmyanmar/v27/AlZZ_y1ZtY3ymOryg38hOCSdOnFq0FP9_gnYM_ME0QeqLzzW6GJXTxJ5K2vF.woff2") format("woff2"); unicode-range: U+1000-109F, U+200C-200D, U+25CC, U+A92E, U+A9E0-A9FE, U+AA60-AA7F, U+116D0-116E3; }
+
+@font-face { font-family: "Noto Sans Myanmar"; font-style: normal; font-weight: 700; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosansmyanmar/v27/AlZZ_y1ZtY3ymOryg38hOCSdOnFq0FP9_gnYM_ME0QeqLzzW-GJXTxJ5K2vF.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Noto Sans Myanmar"; font-style: normal; font-weight: 700; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosansmyanmar/v27/AlZZ_y1ZtY3ymOryg38hOCSdOnFq0FP9_gnYM_ME0QeqLzzW9mJXTxJ5Kw.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+------MultipartBoundary--zg058FZn96DYWvIOWw27K10F9rdVgRO3pcAzLbvR4s----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-4cab48ec-9958-4470-b79a-edb9853446b3@mhtml.blink
+
+@charset "utf-8";
+
+*, ::before, ::after { --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246 / 0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; }
+
+::backdrop { --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246 / 0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; }
+
+*, ::after, ::before { box-sizing: border-box; border-width: 0px; border-style: solid; border-color: rgb(229, 231, 235); }
+
+::after, ::before { --tw-content: ''; }
+
+:host, html { line-height: 1.5; text-size-adjust: 100%; tab-size: 4; font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; font-feature-settings: normal; font-variation-settings: normal; -webkit-tap-highlight-color: transparent; }
+
+body { margin: 0px; line-height: inherit; }
+
+hr { height: 0px; color: inherit; border-top-width: 1px; }
+
+abbr:where([title]) { text-decoration: underline dotted; }
+
+h1, h2, h3, h4, h5, h6 { font-size: inherit; font-weight: inherit; }
+
+a { color: inherit; text-decoration: inherit; }
+
+b, strong { font-weight: bolder; }
+
+code, kbd, pre, samp { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; font-feature-settings: normal; font-variation-settings: normal; font-size: 1em; }
+
+small { font-size: 80%; }
+
+sub, sup { font-size: 75%; line-height: 0; position: relative; vertical-align: baseline; }
+
+sub { bottom: -0.25em; }
+
+sup { top: -0.5em; }
+
+table { text-indent: 0px; border-color: inherit; border-collapse: collapse; }
+
+button, input, optgroup, select, textarea { font-family: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-size: 100%; font-weight: inherit; line-height: inherit; letter-spacing: inherit; color: inherit; margin: 0px; padding: 0px; }
+
+button, select { text-transform: none; }
+
+button, input:where([type="button"]), input:where([type="reset"]), input:where([type="submit"]) { appearance: button; background-color: transparent; background-image: none; }
+
+progress { vertical-align: baseline; }
+
+::-webkit-inner-spin-button, ::-webkit-outer-spin-button { height: auto; }
+
+[type="search"] { appearance: textfield; outline-offset: -2px; }
+
+::-webkit-search-decoration { appearance: none; }
+
+::-webkit-file-upload-button { appearance: button; font: inherit; }
+
+summary { display: list-item; }
+
+blockquote, dd, dl, figure, h1, h2, h3, h4, h5, h6, hr, p, pre { margin: 0px; }
+
+fieldset { margin: 0px; padding: 0px; }
+
+legend { padding: 0px; }
+
+menu, ol, ul { list-style: none; margin: 0px; padding: 0px; }
+
+dialog { padding: 0px; }
+
+textarea { resize: vertical; }
+
+input::placeholder, textarea::placeholder { opacity: 1; color: rgb(156, 163, 175); }
+
+[role="button"], button { cursor: pointer; }
+
+:disabled { cursor: default; }
+
+audio, canvas, embed, iframe, img, object, svg, video { display: block; vertical-align: middle; }
+
+img, video { max-width: 100%; height: auto; }
+
+[hidden]:where(:not([hidden="until-found"])) { display: none; }
+
+.pointer-events-none { pointer-events: none; }
+
+.fixed { position: fixed; }
+
+.absolute { position: absolute; }
+
+.inset-0 { inset: 0px; }
+
+.bottom-6 { bottom: 1.5rem; }
+
+.left-1\/2 { left: 50%; }
+
+.top-1\/2 { top: 50%; }
+
+.z-50 { z-index: 50; }
+
+.z-\[60\] { z-index: 60; }
+
+.mx-auto { margin-left: auto; margin-right: auto; }
+
+.-mt-0\.5 { margin-top: -0.125rem; }
+
+.mb-2 { margin-bottom: 0.5rem; }
+
+.mb-3 { margin-bottom: 0.75rem; }
+
+.mb-5 { margin-bottom: 1.25rem; }
+
+.ml-1 { margin-left: 0.25rem; }
+
+.mt-1 { margin-top: 0.25rem; }
+
+.mt-3 { margin-top: 0.75rem; }
+
+.mt-4 { margin-top: 1rem; }
+
+.mt-5 { margin-top: 1.25rem; }
+
+.mt-6 { margin-top: 1.5rem; }
+
+.mb-1 { margin-bottom: 0.25rem; }
+
+.mb-4 { margin-bottom: 1rem; }
+
+.mt-10 { margin-top: 2.5rem; }
+
+.mt-7 { margin-top: 1.75rem; }
+
+.mt-0\.5 { margin-top: 0.125rem; }
+
+.mt-2 { margin-top: 0.5rem; }
+
+.flex { display: flex; }
+
+.grid { display: grid; }
+
+.hidden { display: none; }
+
+.\!h-\[38px\] { height: 38px !important; }
+
+.h-10 { height: 2.5rem; }
+
+.h-\[4px\] { height: 4px; }
+
+.h-full { height: 100%; }
+
+.max-h-\[160px\] { max-height: 160px; }
+
+.max-h-\[520px\] { max-height: 520px; }
+
+.min-h-screen { min-height: 100vh; }
+
+.\!w-\[38px\] { width: 38px !important; }
+
+.w-10 { width: 2.5rem; }
+
+.w-\[92\%\] { width: 92%; }
+
+.w-full { width: 100%; }
+
+.max-w-\[200px\] { max-width: 200px; }
+
+.max-w-\[290px\] { max-width: 290px; }
+
+.max-w-\[980px\] { max-width: 980px; }
+
+.max-w-\[440px\] { max-width: 440px; }
+
+.-translate-x-1\/2 { --tw-translate-x: -50%; transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y)); }
+
+.-translate-y-1\/2 { --tw-translate-y: -50%; transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y)); }
+
+.cursor-pointer { cursor: pointer; }
+
+.grid-cols-1 { grid-template-columns: repeat(1, minmax(0px, 1fr)); }
+
+.grid-cols-2 { grid-template-columns: repeat(2, minmax(0px, 1fr)); }
+
+.flex-col { flex-direction: column; }
+
+.flex-wrap { flex-wrap: wrap; }
+
+.items-start { align-items: flex-start; }
+
+.items-center { align-items: center; }
+
+.justify-center { justify-content: center; }
+
+.justify-between { justify-content: space-between; }
+
+.gap-1\.5 { gap: 0.375rem; }
+
+.gap-2 { gap: 0.5rem; }
+
+.gap-3 { gap: 0.75rem; }
+
+.gap-6 { gap: 1.5rem; }
+
+.space-y-1\.5 > :not([hidden]) ~ :not([hidden]) { --tw-space-y-reverse: 0; margin-top: calc(0.375rem * calc(1 - var(--tw-space-y-reverse))); margin-bottom: calc(0.375rem * var(--tw-space-y-reverse)); }
+
+.space-y-2\.5 > :not([hidden]) ~ :not([hidden]) { --tw-space-y-reverse: 0; margin-top: calc(0.625rem * calc(1 - var(--tw-space-y-reverse))); margin-bottom: calc(0.625rem * var(--tw-space-y-reverse)); }
+
+.space-y-3 > :not([hidden]) ~ :not([hidden]) { --tw-space-y-reverse: 0; margin-top: calc(0.75rem * calc(1 - var(--tw-space-y-reverse))); margin-bottom: calc(0.75rem * var(--tw-space-y-reverse)); }
+
+.overflow-auto { overflow: auto; }
+
+.overflow-hidden { overflow: hidden; }
+
+.truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.rounded-\[28px\] { border-radius: 28px; }
+
+.rounded-full { border-radius: 9999px; }
+
+.rounded-\[22px\] { border-radius: 22px; }
+
+.rounded-\[26px\] { border-radius: 26px; }
+
+.rounded-xl { border-radius: 0.75rem; }
+
+.rounded-\[16px\] { border-radius: 16px; }
+
+.border { border-width: 1px; }
+
+.border-t { border-top-width: 1px; }
+
+.border-\[\#e2cfb0\] { --tw-border-opacity: 1; border-color: rgb(226 207 176 / var(--tw-border-opacity, 1)); }
+
+.border-\[\#dec8a8\] { --tw-border-opacity: 1; border-color: rgb(222 200 168 / var(--tw-border-opacity, 1)); }
+
+.border-\[\#eadcc3\] { --tw-border-opacity: 1; border-color: rgb(234 220 195 / var(--tw-border-opacity, 1)); }
+
+.border-\[\#e4d2b6\] { --tw-border-opacity: 1; border-color: rgb(228 210 182 / var(--tw-border-opacity, 1)); }
+
+.bg-\[\#fffcf5\] { --tw-bg-opacity: 1; background-color: rgb(255 252 245 / var(--tw-bg-opacity, 1)); }
+
+.bg-\[\#2b2118\] { --tw-bg-opacity: 1; background-color: rgb(43 33 24 / var(--tw-bg-opacity, 1)); }
+
+.bg-\[\#f3e4c8\] { --tw-bg-opacity: 1; background-color: rgb(243 228 200 / var(--tw-bg-opacity, 1)); }
+
+.bg-black\/45 { background-color: rgba(0, 0, 0, 0.45); }
+
+.bg-gold { --tw-bg-opacity: 1; background-color: rgb(200 154 58 / var(--tw-bg-opacity, 1)); }
+
+.bg-white { --tw-bg-opacity: 1; background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1)); }
+
+.\!bg-\[\#f3e4c8\] { --tw-bg-opacity: 1 !important; background-color: rgb(243 228 200 / var(--tw-bg-opacity, 1)) !important; }
+
+.bg-\[\#c89a3a\] { --tw-bg-opacity: 1; background-color: rgb(200 154 58 / var(--tw-bg-opacity, 1)); }
+
+.bg-\[\#eadccd\] { --tw-bg-opacity: 1; background-color: rgb(234 220 205 / var(--tw-bg-opacity, 1)); }
+
+.px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
+
+.px-4 { padding-left: 1rem; padding-right: 1rem; }
+
+.px-5 { padding-left: 1.25rem; padding-right: 1.25rem; }
+
+.py-1\.5 { padding-top: 0.375rem; padding-bottom: 0.375rem; }
+
+.py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+
+.py-2\.5 { padding-top: 0.625rem; padding-bottom: 0.625rem; }
+
+.py-4 { padding-top: 1rem; padding-bottom: 1rem; }
+
+.py-5 { padding-top: 1.25rem; padding-bottom: 1.25rem; }
+
+.px-3\.5 { padding-left: 0.875rem; padding-right: 0.875rem; }
+
+.py-3 { padding-top: 0.75rem; padding-bottom: 0.75rem; }
+
+.pb-24 { padding-bottom: 6rem; }
+
+.pb-8 { padding-bottom: 2rem; }
+
+.pl-1 { padding-left: 0.25rem; }
+
+.pt-5 { padding-top: 1.25rem; }
+
+.pt-7 { padding-top: 1.75rem; }
+
+.pb-4 { padding-bottom: 1rem; }
+
+.pb-5 { padding-bottom: 1.25rem; }
+
+.pr-1 { padding-right: 0.25rem; }
+
+.pt-4 { padding-top: 1rem; }
+
+.text-center { text-align: center; }
+
+.font-myanmar { font-family: "Noto Sans Myanmar", Pyidaungsu, "Myanmar Text", sans-serif; }
+
+.text-\[11\.5px\] { font-size: 11.5px; }
+
+.text-\[11px\] { font-size: 11px; }
+
+.text-\[12\.5px\] { font-size: 12.5px; }
+
+.text-\[13\.5px\] { font-size: 13.5px; }
+
+.text-\[15px\] { font-size: 15px; }
+
+.text-\[18px\] { font-size: 18px; }
+
+.text-\[68px\] { font-size: 68px; }
+
+.text-\[12\.3px\] { font-size: 12.3px; }
+
+.text-\[12\.7px\] { font-size: 12.7px; }
+
+.text-\[12px\] { font-size: 12px; }
+
+.text-\[13px\] { font-size: 13px; }
+
+.text-\[14px\] { font-size: 14px; }
+
+.text-\[16px\] { font-size: 16px; }
+
+.font-medium { font-weight: 500; }
+
+.font-semibold { font-weight: 600; }
+
+.uppercase { text-transform: uppercase; }
+
+.leading-none { line-height: 1; }
+
+.leading-relaxed { line-height: 1.625; }
+
+.tracking-wider { letter-spacing: 0.05em; }
+
+.text-gold { --tw-text-opacity: 1; color: rgb(200 154 58 / var(--tw-text-opacity, 1)); }
+
+.text-ink { --tw-text-opacity: 1; color: rgb(43 33 24 / var(--tw-text-opacity, 1)); }
+
+.text-muted { --tw-text-opacity: 1; color: rgb(139 120 96 / var(--tw-text-opacity, 1)); }
+
+.text-\[\#7a5220\] { --tw-text-opacity: 1; color: rgb(122 82 32 / var(--tw-text-opacity, 1)); }
+
+.text-\[\#f9f5ec\] { --tw-text-opacity: 1; color: rgb(249 245 236 / var(--tw-text-opacity, 1)); }
+
+.text-red-600 { --tw-text-opacity: 1; color: rgb(220 38 38 / var(--tw-text-opacity, 1)); }
+
+.text-white { --tw-text-opacity: 1; color: rgb(255 255 255 / var(--tw-text-opacity, 1)); }
+
+.antialiased { -webkit-font-smoothing: antialiased; }
+
+.opacity-60 { opacity: 0.6; }
+
+.opacity-0 { opacity: 0; }
+
+.opacity-70 { opacity: 0.7; }
+
+.shadow-2xl { --tw-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25); --tw-shadow-colored: 0 25px 50px -12px var(--tw-shadow-color); box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow); }
+
+.shadow-xl { --tw-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1); --tw-shadow-colored: 0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color); box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow); }
+
+.outline-none { outline: transparent solid 2px; outline-offset: 2px; }
+
+.transition { transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter; transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1); transition-duration: 150ms; }
+
+.duration-200 { transition-duration: 200ms; }
+
+.hover\:bg-\[\#fdf4e3\]:hover { --tw-bg-opacity: 1; background-color: rgb(253 244 227 / var(--tw-bg-opacity, 1)); }
+
+.hover\:bg-\[\#ecdbb6\]:hover { --tw-bg-opacity: 1; background-color: rgb(236 219 182 / var(--tw-bg-opacity, 1)); }
+
+.hover\:underline:hover { text-decoration-line: underline; }
+
+.focus\:border-gold:focus { --tw-border-opacity: 1; border-color: rgb(200 154 58 / var(--tw-border-opacity, 1)); }
+
+.dark\:border-\[\#423731\]:is(.dark *) { --tw-border-opacity: 1; border-color: rgb(66 55 49 / var(--tw-border-opacity, 1)); }
+
+.dark\:border-\[\#352d27\]:is(.dark *) { --tw-border-opacity: 1; border-color: rgb(53 45 39 / var(--tw-border-opacity, 1)); }
+
+.dark\:border-\[\#3d3530\]:is(.dark *) { --tw-border-opacity: 1; border-color: rgb(61 53 48 / var(--tw-border-opacity, 1)); }
+
+.dark\:border-\[\#3a312b\]:is(.dark *) { --tw-border-opacity: 1; border-color: rgb(58 49 43 / var(--tw-border-opacity, 1)); }
+
+.dark\:bg-dark-surface:is(.dark *) { --tw-bg-opacity: 1; background-color: rgb(41 37 36 / var(--tw-bg-opacity, 1)); }
+
+.dark\:bg-\[\#342d27\]:is(.dark *) { --tw-bg-opacity: 1; background-color: rgb(52 45 39 / var(--tw-bg-opacity, 1)); }
+
+.dark\:bg-dark-card:is(.dark *) { --tw-bg-opacity: 1; background-color: rgb(47 42 38 / var(--tw-bg-opacity, 1)); }
+
+.dark\:\!bg-\[\#342d27\]:is(.dark *) { --tw-bg-opacity: 1 !important; background-color: rgb(52 45 39 / var(--tw-bg-opacity, 1)) !important; }
+
+.dark\:bg-\[\#352d27\]:is(.dark *) { --tw-bg-opacity: 1; background-color: rgb(53 45 39 / var(--tw-bg-opacity, 1)); }
+
+.dark\:text-dark-ink:is(.dark *) { --tw-text-opacity: 1; color: rgb(249 245 236 / var(--tw-text-opacity, 1)); }
+
+.dark\:text-dark-muted:is(.dark *) { --tw-text-opacity: 1; color: rgb(191 169 140 / var(--tw-text-opacity, 1)); }
+
+.dark\:text-\[\#e2c990\]:is(.dark *) { --tw-text-opacity: 1; color: rgb(226 201 144 / var(--tw-text-opacity, 1)); }
+
+.dark\:text-red-400:is(.dark *) { --tw-text-opacity: 1; color: rgb(248 113 113 / var(--tw-text-opacity, 1)); }
+
+.dark\:hover\:bg-\[\#312b26\]:hover:is(.dark *) { --tw-bg-opacity: 1; background-color: rgb(49 43 38 / var(--tw-bg-opacity, 1)); }
+
+@media (min-width: 640px) {
+  .sm\:mb-7 { margin-bottom: 1.75rem; }
+  .sm\:px-7 { padding-left: 1.75rem; padding-right: 1.75rem; }
+  .sm\:px-9 { padding-left: 2.25rem; padding-right: 2.25rem; }
+  .sm\:px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+  .sm\:pb-10 { padding-bottom: 2.5rem; }
+  .sm\:pb-12 { padding-bottom: 3rem; }
+  .sm\:text-\[20px\] { font-size: 20px; }
+  .sm\:text-\[82px\] { font-size: 82px; }
+}
+
+@media (min-width: 1024px) {
+  .lg\:grid-cols-\[1\.15fr_0\.85fr\] { grid-template-columns: 1.15fr 0.85fr; }
+  .lg\:gap-8 { gap: 2rem; }
+  .lg\:px-8 { padding-left: 2rem; padding-right: 2rem; }
+}
+------MultipartBoundary--zg058FZn96DYWvIOWw27K10F9rdVgRO3pcAzLbvR4s----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-07b608a2-c84f-485e-8528-79d29f2f02e6@mhtml.blink
+
+@charset "utf-8";
+
+html, body { touch-action: manipulation; text-size-adjust: 100%; overscroll-behavior: none; -webkit-font-smoothing: antialiased; }
+
+body { font-family: "Noto Sans Myanmar", Pyidaungsu, "Myanmar Text", sans-serif; background-color: rgb(249, 245, 236); color: rgb(43, 33, 24); transition: background-color 0.25s, color 0.25s; }
+
+.dark body, html.dark body { background-color: rgb(28, 25, 23); color: rgb(249, 245, 236); }
+
+.bead-wrap { position: relative; width: 100%; max-width: 280px; margin-left: auto; margin-right: auto; aspect-ratio: 1 / 1; isolation: isolate; }
+
+.bead { touch-action: manipulation; user-select: none; -webkit-tap-highlight-color: transparent; width: 100%; height: 100%; border-radius: 9999px; position: relative; cursor: pointer; transition: transform 0.08s; box-shadow: rgba(98, 63, 22, 0.22) 0px 22px 48px, rgba(98, 63, 22, 0.14) 0px 8px 18px, rgba(255, 247, 230, 0.55) 0px 24px 38px inset, rgba(82, 45, 10, 0.22) 0px -18px 28px inset; }
+
+.dark .bead { box-shadow: rgba(0, 0, 0, 0.55) 0px 24px 56px, rgba(0, 0, 0, 0.4) 0px 8px 20px, rgba(255, 255, 255, 0.1) 0px 22px 34px inset, rgba(0, 0, 0, 0.35) 0px -18px 28px inset; }
+
+.bead:active, .bead.bead-pressed { transform: scale(0.965); }
+
+.bead-ring { position: absolute; inset: -14px; border-radius: 9999px; background: radial-gradient(circle, rgba(200, 154, 58, 0.17) 0%, rgba(200, 154, 58, 0.075) 48%, transparent 70%); z-index: -1; pointer-events: none; }
+
+.dark .bead-ring { background: radial-gradient(circle, rgba(200, 154, 58, 0.1) 0%, rgba(200, 154, 58, 0.03) 48%, transparent 70%); }
+
+.bead-highlight { position: absolute; top: 13%; left: 22%; width: 34%; height: 28%; background: radial-gradient(rgba(255, 248, 231, 0.8) 0%, rgba(255, 248, 231, 0.26) 55%, transparent 75%); border-radius: 50%; transform: rotate(-18deg); pointer-events: none; }
+
+.bead-grain { position: absolute; inset: 0px; border-radius: 9999px; overflow: hidden; opacity: 0.68; pointer-events: none; mix-blend-mode: multiply; }
+
+.bead-top-cap { position: absolute; top: 15px; left: 50%; transform: translateX(-50%); width: 58px; height: 30px; border-radius: 14px 14px 20px 20px; background: linear-gradient(rgb(215, 180, 106), rgb(181, 130, 47)); box-shadow: rgba(105, 65, 18, 0.28) 0px 3px 8px, rgba(255, 240, 205, 0.8) 0px 1px 2px inset; z-index: 2; pointer-events: none; }
+
+.bead-top-knob { position: absolute; top: -8px; left: 50%; transform: translateX(-50%); width: 22px; height: 22px; border-radius: 9999px; background: linear-gradient(rgb(226, 194, 125), rgb(184, 126, 47)); box-shadow: rgba(105, 65, 18, 0.28) 0px 2px 5px; }
+
+.bead-center-om { position: absolute; inset: 0px; display: flex; align-items: center; justify-content: center; pointer-events: none; color: rgba(101, 62, 18, 0.33); font-size: 54px; font-weight: 600; letter-spacing: 0.02em; }
+
+.dark .bead-center-om { color: rgba(255, 235, 192, 0.25); }
+
+.bead.skin-gold { background: radial-gradient(circle at 35% 30%, rgb(247, 217, 141) 0%, rgb(217, 168, 76) 34%, rgb(185, 122, 42) 62%, rgb(143, 85, 24) 100%); }
+
+.bead.skin-wood { background: radial-gradient(circle at 36% 30%, rgb(216, 169, 123) 0%, rgb(178, 107, 58) 38%, rgb(123, 61, 29) 68%, rgb(78, 35, 16) 100%); }
+
+.bead.skin-wood .bead-top-cap { background: linear-gradient(rgb(185, 122, 78), rgb(123, 61, 29)); }
+
+.bead.skin-wood .bead-top-knob { background: linear-gradient(rgb(201, 145, 104), rgb(138, 75, 37)); }
+
+.bead.skin-wood .bead-center-om { color: rgba(67, 28, 10, 0.35); }
+
+.bead.skin-jade { background: radial-gradient(circle at 36% 30%, rgb(191, 233, 210) 0%, rgb(94, 191, 143) 36%, rgb(47, 141, 104) 65%, rgb(26, 92, 68) 100%); }
+
+.bead.skin-jade .bead-top-cap { background: linear-gradient(rgb(116, 200, 158), rgb(43, 130, 96)); }
+
+.bead.skin-jade .bead-top-knob { background: linear-gradient(rgb(148, 216, 181), rgb(58, 158, 115)); }
+
+.bead.skin-jade .bead-center-om { color: rgba(16, 65, 45, 0.38); }
+
+.bead.skin-bodhi { background: radial-gradient(circle at 36% 30%, rgb(139, 107, 82) 0%, rgb(91, 58, 39) 40%, rgb(58, 33, 22) 68%, rgb(34, 18, 11) 100%); }
+
+.bead.skin-bodhi .bead-top-cap { background: linear-gradient(rgb(113, 80, 58), rgb(58, 33, 22)); }
+
+.bead.skin-bodhi .bead-top-knob { background: linear-gradient(rgb(138, 98, 71), rgb(74, 43, 26)); }
+
+.bead.skin-bodhi .bead-center-om { color: rgba(255, 224, 185, 0.24); }
+
+.bead.skin-lotus { background: radial-gradient(circle at 36% 30%, rgb(255, 214, 228) 0%, rgb(232, 154, 179) 36%, rgb(198, 93, 127) 64%, rgb(156, 52, 89) 100%); }
+
+.bead.skin-lotus .bead-top-cap { background: linear-gradient(rgb(232, 163, 185), rgb(188, 79, 115)); }
+
+.bead.skin-lotus .bead-top-knob { background: linear-gradient(rgb(240, 184, 200), rgb(202, 93, 128)); }
+
+.bead.skin-lotus .bead-center-om { color: rgba(115, 25, 58, 0.3); }
+
+.skin-swatch { width: 40px; height: 40px; border-radius: 9999px; border: 2.5px solid transparent; cursor: pointer; transition: 0.15s; box-shadow: rgba(0, 0, 0, 0.11) 0px 2px 8px; flex-shrink: 0; }
+
+.skin-swatch.active { border-color: rgb(200, 154, 58); box-shadow: rgba(200, 154, 58, 0.22) 0px 0px 0px 3px; transform: scale(1.06); }
+
+.dark .skin-swatch.active { border-color: rgb(224, 178, 90); }
+
+.no-select { user-select: none; }
+
+.counter-num { font-variant-numeric: tabular-nums; letter-spacing: -0.015em; font-weight: 700; }
+
+.bead-ripple { position: absolute; border-radius: 9999px; background: rgba(255, 240, 200, 0.45); transform: scale(0); animation: 0.48s ease-out 0s 1 normal forwards running ripple-fade; pointer-events: none; }
+
+@keyframes ripple-fade { 
+  100% { transform: scale(2.4); opacity: 0; }
+}
+
+.soft-card { background: rgb(255, 252, 245); border: 1px solid rgb(234, 220, 195); box-shadow: rgba(125, 84, 31, 0.06) 0px 4px 24px; }
+
+.dark .soft-card { background: rgb(41, 37, 36); border-color: rgb(61, 53, 48); box-shadow: none; }
+
+.chant-row { transition: background 0.12s; }
+
+.chant-row.active { background: rgb(253, 244, 225); border-color: rgb(226, 199, 138) !important; }
+
+.dark .chant-row.active { background: rgb(52, 45, 39); border-color: rgb(123, 98, 57) !important; }
+
+.target-pill { border: 1.5px solid rgb(226, 207, 176); background: rgb(255, 252, 245); color: rgb(107, 83, 53); border-radius: 9999px; padding: 7px 15px; font-size: 14.5px; font-weight: 600; transition: 0.13s; cursor: pointer; }
+
+.target-pill.active { background: rgb(200, 154, 58); border-color: rgb(200, 154, 58); color: white; }
+
+.dark .target-pill { background: rgb(41, 37, 36); border-color: rgb(66, 55, 49); color: rgb(213, 193, 164); }
+
+.dark .target-pill.active { background: rgb(200, 154, 58); color: rgb(28, 25, 23); border-color: rgb(200, 154, 58); }
+
+.icon-btn { width: 40px; height: 40px; border-radius: 9999px; display: inline-flex; align-items: center; justify-content: center; background: rgb(255, 252, 245); border: 1px solid rgb(229, 212, 185); color: rgb(106, 79, 47); transition: 0.12s; }
+
+.icon-btn:hover { background: rgb(253, 244, 227); }
+
+.dark .icon-btn { background: rgb(41, 37, 36); border-color: rgb(61, 53, 48); color: rgb(217, 197, 168); }
+
+.dark .icon-btn:hover { background: rgb(49, 43, 38); }
+
+.progress-track { height: 6px; background: rgb(232, 219, 196); border-radius: 999px; overflow: hidden; }
+
+.dark .progress-track { background: rgb(58, 50, 44); }
+
+.progress-fill { height: 100%; background: linear-gradient(90deg, rgb(200, 154, 58), rgb(212, 167, 74)); border-radius: 999px; transition: width 0.25s; }
+
+input, textarea { font-family: "Noto Sans Myanmar", Pyidaungsu, "Myanmar Text", sans-serif !important; }
+
+.mala-strand { width: 2px; height: 38px; background: linear-gradient(rgb(200, 154, 58), rgb(166, 124, 42)); margin: 0px auto; opacity: 0.9; border-radius: 2px; }
+
+.dark .mala-strand { opacity: 0.7; }
+
+.hint-tap { color: rgb(154, 123, 85); }
+
+.dark .hint-tap { color: rgb(191, 169, 140); }
+
+::-webkit-scrollbar { width: 8px; }
+
+::-webkit-scrollbar-thumb { background: rgb(222, 201, 170); border-radius: 8px; }
+
+.dark ::-webkit-scrollbar-thumb { background: rgb(65, 56, 49); }
+
+button:focus-visible, .skin-swatch:focus-visible { outline: rgb(200, 154, 58) solid 2px; outline-offset: 2px; }
+
+@media (max-width: 380px) {
+  .bead-wrap { max-width: 240px; }
+}
+------MultipartBoundary--zg058FZn96DYWvIOWw27K10F9rdVgRO3pcAzLbvR4s------
